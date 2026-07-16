@@ -4,12 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Entrar- Loja Digital</title>
+     
     <link 
      rel="stylesheet" 
-     href="../styles/login.css"
+     href="../styles/reset.css"
+    
+     />
+    <link
+     rel="stylesheet" 
+     href="../styles/global.css"
     />
+    
 </head>
-<body>
+<body> 
     <header>
         <nav>
             <a href="../../index.html">
@@ -23,5 +30,54 @@
             </a>
         </nav>
     </header>
+    <main>
+        <form >
+            <h1>acesse sua conta</h1>
+            <p>Não possui conta? Registre-se <a href="#">aqui.</a></p>
+            <div>
+                <div>
+                    <label>Email *</label>
+                    <input 
+                    type="email"
+                    placeholder="Insira seu Email">
+                
+                </div>
+                <div>
+                    <label>Senha *</label>
+                    <input 
+                    type="password" 
+                    placeholder="Insira sua Senha"/>
+                </div>
+            </div class="inputs">
+            <span>
+                <a href="#">esqueçi minha senha</a>
+            </span>
+            <button>acesse sua conta</button>
+            <div class="others"> 
+                <span>ou faça login com</span>
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <img 
+                                    src="../assets/gmail 1.svg" 
+                                    alt="icone do gmail"
+                                />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img 
+                                    src="../assets/facebook.svg"
+                                    alt="icone do facebook"
+                                /> 
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        
+        </form>
+    </main>
 </body>
 </html>
